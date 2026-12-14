@@ -127,7 +127,7 @@ def cktp(addr,dkx,klk):
 
 def rst1():
 	dkx=[set(),set()]
-	kliz=ldcsv('c149ind')
+	kliz=ldcsv('kot')	#('c149ind')
 	for li in kliz:
 		li=li.split('\t')
 		vv=1
@@ -138,7 +138,7 @@ def rst1():
 		if li.startswith('#'):
 			print(li); continue
 		li=li.split('\t')
-		adrz=li[1].lower().split('.')
+		adrz=li[1].split('.')
 		klk=[[],[],[]]
 		for addr in adrz: cktp(addr,dkx,klk)
 		klk=klk[0]+klk[1]+klk[2]
